@@ -1,0 +1,141 @@
+{
+  "version": "1.0",
+  "name": "World Generator Climate Rules",
+  "description": "Configuration rules for procedural world generation including terrain, biomes, and climate zones.",
+  
+  "terrain": {
+    "baseHeight": 50,
+    "heightScale": 25,
+    "waterLevel": 48,
+    "noiseOctaves": 6,
+    "noisePersistence": 0.5,
+    "noiseLacunarity": 2.0
+  },
+  
+  "biomes": {
+    "enabled": true,
+    "transitionSmoothness": 10,
+    "defaultBiome": "grassland",
+    "biomes": [
+      {
+        "name": "ocean",
+        "minElevation": -50,
+        "maxElevation": 2,
+        "color": "#1e90ff"
+      },
+      {
+        "name": "beach",
+        "minElevation": 2,
+        "maxElevation": 10,
+        "color": "#f4a460"
+      },
+      {
+        "name": "grassland",
+        "minElevation": 10,
+        "maxElevation": 150,
+        "color": "#228b22"
+      },
+      {
+        "name": "forest",
+        "minElevation": 150,
+        "maxElevation": 300,
+        "color": "#006400"
+      },
+      {
+        "name": "mountain",
+        "minElevation": 300,
+        "maxElevation": 800,
+        "color": "#708090"
+      },
+      {
+        "name": "snow",
+        "minElevation": 800,
+        "maxElevation": 2000,
+        "color": "#ffffff"
+      }
+    ]
+  },
+  
+  "climateZones": {
+    "enabled": true,
+    "zones": [
+      {
+        "name": "tropical",
+        "latitudeRange": [-35, 35],
+        "temperatureMultiplier": 1.2,
+        "rainfallMultiplier": 1.5
+      },
+      {
+        "name": "temperate",
+        "latitudeRange": [35, 55],
+        "temperatureMultiplier": 0.9,
+        "rainfallMultiplier": 1.0
+      },
+      {
+        "name": "cold",
+        "latitudeRange": [55, 70],
+        "temperatureMultiplier": 0.6,
+        "rainfallMultiplier": 0.8
+      },
+      {
+        "name": "polar",
+        "latitudeRange": [70, 90],
+        "temperatureMultiplier": 0.3,
+        "rainfallMultiplier": 0.5
+      }
+    ]
+  },
+  
+  "features": {
+    "enabled": true,
+    "oceanFeatures": {
+      "islands": {
+        "probability": 0.15,
+        "minSize": 20,
+        "maxSize": 200
+      },
+      "reefs": {
+        "probability": 0.08,
+        "minSize": 30,
+        "maxSize": 150
+      }
+    },
+    "landFeatures": {
+      "caves": {
+        "enabled": true,
+        "probability": 0.2,
+        "depthThreshold": 50
+      },
+      "valleys": {
+        "enabled": true,
+        "widthRange": [100, 500],
+        "lengthRange": [500, 3000]
+      }
+    }
+  },
+  
+  "resources": {
+    "enabled": true,
+    "deposits": [
+      {
+        "type": "ore",
+        "probability": 0.05,
+        "minElevation": 100,
+        "maxElevation": 700
+      },
+      {
+        "type": "gem",
+        "probability": 0.02,
+        "minElevation": 150,
+        "maxElevation": 600
+      }
+    ]
+  },
+  
+  "settings": {
+    "seed": null,
+    "resolution": 4096,
+    "useDeterministicGeneration": true,
+    "parallelProcessing": false
+  }
+}

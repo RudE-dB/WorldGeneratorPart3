@@ -1,6 +1,7 @@
 ﻿using UnityEngine;
 using System;
 using System.Collections.Generic;
+using System.Threading;
 
 public enum HeightType
 {
@@ -41,14 +42,21 @@ public class Tile
 	public HeightType HeightType;
 	public HeatType HeatType;
 	public MoistureType MoistureType;
+	public BiomeType BiomeType;
 	
 	public float HeightValue { get; set; }
 	public float HeatValue { get; set; }
 	public float MoistureValue { get ; set; }
 	public int X, Y;
 	public int Bitmask;
+	public int BiomeBitmask;
 
-	public Tile Left;
+    public HexCoord Coord { get; internal set; }
+    public bool Walkable = true;
+    public float MoveCost = 1f;   // doit rester >= 1 pour que l'heuristique A* soit admissible
+
+    public GameObject view; // à assigner à la création
+    public Tile Left;
 	public Tile Right;
 	public Tile Top;
 	public Tile Bottom;
@@ -56,15 +64,42 @@ public class Tile
 	public bool Collidable;
 	public bool FloodFilled;
 
-	public Color Color = Color.black;
+    public Color Color = Color.black;
 
-	public List<River> Rivers = new List<River>();
+    //biome map
+    private static Color Ice = Color.white;
+    private static Color Desert = new Color(238 / 255f, 218 / 255f, 130 / 255f, 1);
+    private static Color Savanna = new Color(177 / 255f, 209 / 255f, 110 / 255f, 1);
+    private static Color TropicalRainforest = new Color(66 / 255f, 123 / 255f, 25 / 255f, 1);
+    private static Color Tundra = new Color(96 / 255f, 131 / 255f, 112 / 255f, 1);
+    private static Color TemperateRainforest = new Color(29 / 255f, 73 / 255f, 40 / 255f, 1);
+    private static Color Grassland = new Color(164 / 255f, 225 / 255f, 99 / 255f, 1);
+    private static Color SeasonalForest = new Color(73 / 255f, 100 / 255f, 35 / 255f, 1);
+    private static Color BorealForest = new Color(95 / 255f, 115 / 255f, 62 / 255f, 1);
+    private static Color Woodland = new Color(139 / 255f, 175 / 255f, 90 / 255f, 1);
+
+    public List<River> Rivers = new List<River>();
 
 	public int RiverSize { get ;set; }
 		
 	public Tile()
 	{
 	}
+
+	public void SetColor()
+	{
+		if (BiomeType == BiomeType.Ice) { Color = Ice; }
+        if (BiomeType == BiomeType.Desert) { Color = Desert; }
+        if (BiomeType == BiomeType.Savanna) { Color = Savanna; }
+        if (BiomeType == BiomeType.TropicalRainforest) { Color = TropicalRainforest; }
+        if (BiomeType == BiomeType.Tundra) { Color = Tundra; }
+        if (BiomeType == BiomeType.TemperateRainforest) { Color = TemperateRainforest; }
+        if (BiomeType == BiomeType.Grassland) { Color = Grassland; }
+        if (BiomeType == BiomeType.SeasonalForest) { Color = SeasonalForest; }
+        if (BiomeType == BiomeType.BorealForest) { Color = BorealForest; }
+        if (BiomeType == BiomeType.Woodland) { Color = Woodland; }
+		if (!Collidable) { Color = Color.cadetBlue; }
+    }
 
 	public void UpdateBitmask()
 	{
@@ -82,7 +117,25 @@ public class Tile
 		Bitmask = count;
 	}
 
-	
+	public void UpdateBiomeBitmask()
+	{
+        int count = 0;
+
+        if (Collidable && Top.BiomeType == BiomeType)
+            count += 1;
+        if (Collidable && Right.BiomeType == BiomeType)
+            count += 2;
+        if (Collidable && Bottom.BiomeType == BiomeType)
+            count += 4;
+        if (Collidable && Left.BiomeType == BiomeType)
+            count += 8;
+
+        BiomeBitmask = count;
+    }
+
+
+
+
 	public int GetRiverNeighborCount(River river)
 	{
 		int count = 0;

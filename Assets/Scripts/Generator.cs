@@ -2,6 +2,20 @@ using UnityEngine;
 using AccidentalNoise;
 using System.Collections.Generic;
 
+public enum BiomeType
+{
+    Desert,
+    Savanna,
+    TropicalRainforest,
+    Grassland,
+    Woodland,
+    SeasonalForest,
+    TemperateRainforest,
+    BorealForest,
+    Tundra,
+    Ice
+}
+
 public class Generator : MonoBehaviour {
 
 	int Seed;
@@ -77,9 +91,18 @@ public class Generator : MonoBehaviour {
 	[SerializeField]
 	int MaxRiverIntersections = 2;
 
+	[SerializeField]
+	GameObject HexPrefab;
 
-	// private variables
-	ImplicitFractal HeightMap;
+    HexGrid grid;
+
+	HexLayout layout;
+
+	public Camera myCamera;
+
+
+    // private variables
+    ImplicitFractal HeightMap;
 	ImplicitCombiner HeatMap;
 	ImplicitFractal MoistureMap;
 
@@ -94,39 +117,119 @@ public class Generator : MonoBehaviour {
 
 	List<River> Rivers = new List<River>();	
 	List<RiverGroup> RiverGroups = new List<RiverGroup>();
-		
-	// Our texture output gameobject
-	MeshRenderer HeightMapRenderer;
+
+    BiomeType[,] BiomeTable = new BiomeType[6, 6] { 
+ //COLDEST //COLDER //COLD //HOT //HOTTER //HOTTEST
+ { BiomeType.Ice, BiomeType.Tundra, BiomeType.Grassland, BiomeType.Desert, BiomeType.Desert, BiomeType.Desert }, //DRYEST
+ { BiomeType.Ice, BiomeType.Tundra, BiomeType.Grassland, BiomeType.Desert, BiomeType.Desert, BiomeType.Desert }, //DRYER
+ { BiomeType.Ice, BiomeType.Tundra, BiomeType.Woodland, BiomeType.Woodland, BiomeType.Savanna, BiomeType.Savanna }, //DRY
+ { BiomeType.Ice, BiomeType.Tundra, BiomeType.BorealForest, BiomeType.Woodland, BiomeType.Savanna, BiomeType.Savanna }, //WET
+ { BiomeType.Ice, BiomeType.Tundra, BiomeType.BorealForest, BiomeType.SeasonalForest, BiomeType.TropicalRainforest, BiomeType.TropicalRainforest }, //WETTER
+ { BiomeType.Ice, BiomeType.Tundra, BiomeType.BorealForest, BiomeType.TemperateRainforest, BiomeType.TropicalRainforest, BiomeType.TropicalRainforest } //WETTEST
+};
+
+    // Our texture output gameobject
+    MeshRenderer HeightMapRenderer;
 	MeshRenderer HeatMapRenderer;
 	MeshRenderer MoistureMapRenderer;
 
+	MeshRenderer BiomeMapRenderer;
+
 	void Start()
 	{
-		Seed = UnityEngine.Random.Range (0, int.MaxValue);
 
-		HeightMapRenderer = transform.Find ("HeightTexture").GetComponent<MeshRenderer> ();
-		HeatMapRenderer = transform.Find ("HeatTexture").GetComponent<MeshRenderer> ();
-		MoistureMapRenderer = transform.Find ("MoistureTexture").GetComponent<MeshRenderer> ();
+		//HexLayout layout = new HexLayout(1f, Vector3.zero, HexPlane.XZ);
 
-		Initialize ();
-		GetData ();
-		LoadTiles ();
+		Seed = UnityEngine.Random.Range(0, int.MaxValue);
 
-		UpdateNeighbors ();
+		HeightMapRenderer = transform.Find("HeightTexture").GetComponent<MeshRenderer>();
+		HeatMapRenderer = transform.Find("HeatTexture").GetComponent<MeshRenderer>();
+		MoistureMapRenderer = transform.Find("MoistureTexture").GetComponent<MeshRenderer>();
+		BiomeMapRenderer = transform.Find("BiomeTexture").GetComponent<MeshRenderer>();
 
-		GenerateRivers ();
-		BuildRiverGroups ();
-		DigRiverGroups ();
-		AdjustMoistureMap ();
 
-		UpdateBitmasks ();
-		FloodFill ();
+		Initialize();
+		GetData();
+		LoadTiles();
 
-		HeightMapRenderer.materials [0].mainTexture = TextureGenerator.GetHeightMapTexture(Width, Height, Tiles);
-		HeatMapRenderer.materials[0].mainTexture = TextureGenerator.GetHeatMapTexture (Width, Height, Tiles);
-		MoistureMapRenderer.materials[0].mainTexture = TextureGenerator.GetMoistureMapTexture (Width, Height, Tiles);
+		//UpdateNeighbors ();
 
-	}
+		//GenerateRivers ();
+		//BuildRiverGroups ();
+		//DigRiverGroups ();
+		//AdjustMoistureMap ();
+
+		//UpdateBitmasks ();
+		//FloodFill ();
+
+		GenerateBiomeMap();
+		//UpdateBiomeBitmasks();
+
+		HeightMapRenderer.materials[0].mainTexture = TextureGenerator.GetHeightMapTexture(Width, Height, Tiles);
+		HeatMapRenderer.materials[0].mainTexture = TextureGenerator.GetHeatMapTexture(Width, Height, Tiles);
+		MoistureMapRenderer.materials[0].mainTexture = TextureGenerator.GetMoistureMapTexture(Width, Height, Tiles);
+		BiomeMapRenderer.materials[0].mainTexture = TextureGenerator.GetBiomeMapTexture(Width, Height, Tiles, ColdestValue, ColderValue, ColdValue);
+
+		HeightMapRenderer.enabled = false;
+		HeatMapRenderer.enabled = false;
+		MoistureMapRenderer.enabled = false;
+		BiomeMapRenderer.enabled = false;
+
+		// 1. Migration de ton ancien tableau (ou création directe)
+		HexGrid grid = HexGrid.FromArray(Tiles);
+		// ou : HexGrid.CreateRectangle(20, 15, c => new Tile());
+		// ou : HexGrid.CreateHexagon(8, c => new Tile());
+
+		// 2. Placement dans la scène
+		var layout = new HexLayout(size: 1f, origin: Vector3.zero, HexPlane.XZ);
+
+        foreach (var tile in grid.All)
+        {
+            tile.view = Instantiate(HexPrefab, layout.ToWorld(tile.Coord), Quaternion.identity, transform);
+			tile.SetColor();
+            var rend = tile.view.GetComponent<Renderer>();
+			rend.material.color = tile.Color;
+
+			if (tile.Collidable)
+			{
+                // déplacement relatif (ajoute à la position actuelle)
+                tile.view.transform.position += new Vector3(0, 0.1f, 0);
+            }
+
+			/*
+            if (tile.HeightType == HeightType.Snow) 
+			{
+                // déplacement relatif (ajoute à la position actuelle)
+                tile.view.transform.position += new Vector3(0, 0.2f, 0);
+            }
+			*/
+            //rend.material.color = tile.Collidable ? Color.green : Color.gray;
+        }
+        //foreach (var tile in grid.All) { 
+			//tile.view = Instantiate(HexPrefab, layout.ToWorld(c), Quaternion.identity, transform);
+			//tile.view.transform.position = layout.ToWorld(tile.Coord);
+		//}
+			
+        // 3. Clic souris -> tuile
+        Plane ground = new Plane(Vector3.up, Vector3.zero);
+        Ray ray = myCamera.ScreenPointToRay(Input.mousePosition);
+        if (ground.Raycast(ray, out float dist))
+        {
+            HexCoord c = layout.ToHex(ray.GetPoint(dist));
+            Tile clicked = grid.GetTile(c); // null si hors carte
+			Debug.Log(clicked);
+        }
+
+        // 4. Pathfinding
+        //var pathfinder = new HexPathfinder(grid);
+        //var path = new List<HexCoord>();
+        //if (pathfinder.FindPath(start, goal, path)) { /* path = start..goal */ }
+
+        // 5. Zone de déplacement (budget de 5 points de mouvement)
+        //var reachable = new Dictionary<HexCoord, float>();
+        //pathfinder.GetReachable(start, 5f, reachable);
+
+    }
 
 	void Update()
 	{
@@ -143,8 +246,20 @@ public class Generator : MonoBehaviour {
 			HeatMapRenderer.materials[0].mainTexture = TextureGenerator.GetHeatMapTexture (Width, Height, Tiles);
 		}
 	}
-	
-	private void Initialize()
+
+	private void UpdateBiomeBitmasks()
+	{
+        for (var x = 0; x < Width; x++)
+        {
+            for (var y = 0; y < Height; y++)
+            {
+                Tiles[x, y].UpdateBiomeBitmask();
+            }
+        }
+    }
+
+
+    private void Initialize()
 	{
 		// Initialize the HeightMap Generator
 		HeightMap = new ImplicitFractal (FractalType.MULTI, 
@@ -816,8 +931,10 @@ public class Generator : MonoBehaviour {
 				else if (heatValue < WarmValue) t.HeatType = HeatType.Warm;
 				else if (heatValue < WarmerValue) t.HeatType = HeatType.Warmer;
 				else t.HeatType = HeatType.Warmest;
-			
-				Tiles[x,y] = t;
+
+                //t.view = Instantiate(HexPrefab, layout.ToWorld(c), Quaternion.identity, transform);
+                
+                Tiles[x,y] = t;
 			}
 		}
 	}
@@ -936,6 +1053,24 @@ public class Generator : MonoBehaviour {
 	{
 		return Tiles [MathHelper.Mod (t.X + 1, Width), t.Y];
 	}
+    public BiomeType GetBiomeType(Tile tile)
+    {
+        return BiomeTable[(int)tile.MoistureType, (int)tile.HeatType];
+    }
 
+    private void GenerateBiomeMap()
+    {
+        for (var x = 0; x < Width; x++)
+        {
+            for (var y = 0; y < Height; y++)
+            {
+
+                if (!Tiles[x, y].Collidable) continue;
+
+                Tile t = Tiles[x, y];
+                t.BiomeType = GetBiomeType(t);
+            }
+        }
+    }
 
 }
