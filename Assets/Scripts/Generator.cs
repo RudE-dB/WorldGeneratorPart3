@@ -149,7 +149,7 @@ public class Generator : MonoBehaviour {
 		HeightMapRenderer.materials[0].mainTexture = TextureGenerator.GetHeightMapTexture(Width, Height, Tiles);
 		HeatMapRenderer.materials[0].mainTexture = TextureGenerator.GetHeatMapTexture(Width, Height, Tiles);
 		MoistureMapRenderer.materials[0].mainTexture = TextureGenerator.GetMoistureMapTexture(Width, Height, Tiles);
-		BiomeMapRenderer.materials[0].mainTexture = TextureGenerator.GetBiomeMapTexture(Width, Height, Tiles, ColdestValue, ColderValue, ColdValue);
+		//BiomeMapRenderer.materials[0].mainTexture = TextureGenerator.GetBiomeMapTexture(Width, Height, Tiles, ColdestValue, ColderValue, ColdValue);
 
 		HeightMapRenderer.enabled = false;
 		HeatMapRenderer.enabled = false;
@@ -378,9 +378,6 @@ public class Generator : MonoBehaviour {
 				}
 				else if (t.HeightType == HeightType.ShallowWater) {
 					MoistureData.Data[t.X, t.Y] += 3f * t.HeightValue;
-				}
-				else if (t.HeightType == HeightType.Shore) {
-					MoistureData.Data[t.X, t.Y] += 1f * t.HeightValue;
 				}
 				else if (t.HeightType == HeightType.Sand) {
 					MoistureData.Data[t.X, t.Y] += 0.2f * t.HeightValue;

@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\rudyb\\gallant\\WorldGeneratorPart3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\rudyb\\gallant\\worldgeneratorpart3\\assets\\scripts\\generator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\generator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\rudyb\\gallant\\worldgeneratorpart3\\assets\\scripts\\tilegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\tilegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\rudyb\\gallant\\worldgeneratorpart3\\assets\\scripts\\tile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\tile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rudyb\\gallant\\WorldGeneratorPart3\\Assets\\Scripts\\Tile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Tile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\rudyb\\gallant\\worldgeneratorpart3\\assets\\scripts\\generator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\generator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\rudyb\\gallant\\worldgeneratorpart3\\assets\\scripts\\mapdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -39,12 +43,26 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "TileGroup.cs",
+              "DocumentMoniker": "C:\\Users\\rudyb\\gallant\\WorldGeneratorPart3\\Assets\\Scripts\\TileGroup.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TileGroup.cs",
+              "ToolTip": "C:\\Users\\rudyb\\gallant\\WorldGeneratorPart3\\Assets\\Scripts\\TileGroup.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TileGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T17:21:17.679Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Generator.cs",
               "DocumentMoniker": "C:\\Users\\rudyb\\gallant\\WorldGeneratorPart3\\Assets\\Scripts\\Generator.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Generator.cs",
               "ToolTip": "C:\\Users\\rudyb\\gallant\\WorldGeneratorPart3\\Assets\\Scripts\\Generator.cs",
               "RelativeToolTip": "Assets\\Scripts\\Generator.cs",
-              "ViewState": "AgIAALkAAAAAAAAAAAAqwMwAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAACECAAAAAAAAAAAIwBQCAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T17:26:45.149Z",
               "EditorCaption": "",
@@ -52,7 +70,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "CameraController.cs",
               "DocumentMoniker": "C:\\Users\\rudyb\\gallant\\WorldGeneratorPart3\\Assets\\Scripts\\CameraController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\CameraController.cs",
@@ -65,7 +83,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "HexGrid.cs",
               "DocumentMoniker": "C:\\Users\\rudyb\\gallant\\WorldGeneratorPart3\\Assets\\Scripts\\HexGrid.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\HexGrid.cs",
@@ -78,21 +96,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Tile.cs",
-              "DocumentMoniker": "C:\\Users\\rudyb\\gallant\\WorldGeneratorPart3\\Assets\\Scripts\\Tile.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Tile.cs",
-              "ToolTip": "C:\\Users\\rudyb\\gallant\\WorldGeneratorPart3\\Assets\\Scripts\\Tile.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Tile.cs",
-              "ViewState": "AgIAAEoAAAAAAAAAAIA2wGQAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T19:33:31.713Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "MapData.cs",
               "DocumentMoniker": "C:\\Users\\rudyb\\gallant\\WorldGeneratorPart3\\Assets\\Scripts\\MapData.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\MapData.cs",
@@ -105,7 +109,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "TextureGenerator.cs",
               "DocumentMoniker": "C:\\Users\\rudyb\\gallant\\WorldGeneratorPart3\\Assets\\Scripts\\TextureGenerator.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\TextureGenerator.cs",
@@ -114,6 +118,20 @@
               "ViewState": "AgIAAB8AAAAAAAAAAAA5wKQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-20T19:24:05.211Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Tile.cs",
+              "DocumentMoniker": "C:\\Users\\rudyb\\gallant\\WorldGeneratorPart3\\Assets\\Scripts\\Tile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Tile.cs",
+              "ToolTip": "C:\\Users\\rudyb\\gallant\\WorldGeneratorPart3\\Assets\\Scripts\\Tile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Tile.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAADwv4EAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T17:15:01.741Z",
+              "EditorCaption": "",
               "OwnerCaption": "%3"
             }
           ]

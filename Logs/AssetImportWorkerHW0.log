@@ -466,3 +466,247 @@ Memory consumption went from 201.3 MB to 201.0 MB.
 Total: 3.409700 ms (FindLiveObjects: 0.220300 ms CreateObjectMapping: 0.022800 ms MarkObjects: 2.889600 ms  DeleteObjects: 0.144900 ms)
 
 Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 867 unused Assets / (137.2 KB). Loaded Objects now: 1568.
+Memory consumption went from 201.6 MB to 201.5 MB.
+Total: 5.570800 ms (FindLiveObjects: 0.251200 ms CreateObjectMapping: 0.024400 ms MarkObjects: 5.021500 ms  DeleteObjects: 0.133100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T15:28:30.4546181Z
+  Time since last request: 591.53191790000005 seconds.
+  importAddress: GUID: 40443be44f469824aac87e84bec876fe - Path: Assets/Scripts/TextureGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 40443be44f469824aac87e84bec876fe - Path: Assets/Scripts/TextureGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 40443be44f469824aac87e84bec876fe' -> (Import Result ID: 'f8c3e6260292b6711cfef513a78c139b') in 0.092 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e9aa798a20b4475d09e68a9c1ffcbc19 DependenciesID=77ed7f3642ccece779e8bf800c492bb8 StaticDependenciesID=7464295e999ac22c690fd7a09010ad0a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 867 unused Assets / (413.0 KB). Loaded Objects now: 1568.
+Memory consumption went from 202.8 MB to 202.4 MB.
+Total: 9.367400 ms (FindLiveObjects: 2.046800 ms CreateObjectMapping: 0.079500 ms MarkObjects: 6.851700 ms  DeleteObjects: 0.209500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T15:36:31.6941292Z
+  Time since last request: 481.14208530000002 seconds.
+  importAddress: GUID: 40443be44f469824aac87e84bec876fe - Path: Assets/Scripts/TextureGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 40443be44f469824aac87e84bec876fe - Path: Assets/Scripts/TextureGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 40443be44f469824aac87e84bec876fe' -> (Import Result ID: '7f363025a741d4ebe5eb43454d00e258') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5c6818ce1a15ef19d9b191e134375ccf DependenciesID=d0a26d9225a3551e496aeafffc32525d StaticDependenciesID=2479f9ec452a786ad0818ebb3fffaf09 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 867 unused Assets / (31.0 KB). Loaded Objects now: 1568.
+Memory consumption went from 202.6 MB to 202.6 MB.
+Total: 6.366000 ms (FindLiveObjects: 0.523800 ms CreateObjectMapping: 0.078900 ms MarkObjects: 5.467400 ms  DeleteObjects: 0.152700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T15:37:03.7781594Z
+  Time since last request: 32.0791084 seconds.
+  importAddress: GUID: 40443be44f469824aac87e84bec876fe - Path: Assets/Scripts/TextureGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 40443be44f469824aac87e84bec876fe - Path: Assets/Scripts/TextureGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 40443be44f469824aac87e84bec876fe' -> (Import Result ID: 'e74afa8a061d1480218b1680334e3e45') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=09e26260901defdac8b433584cd57364 DependenciesID=7a54c54482c1142998847e2e36f237a2 StaticDependenciesID=918a539716bc83bfcbd35a879fb732b0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 867 unused Assets / (273.2 KB). Loaded Objects now: 1568.
+Memory consumption went from 202.6 MB to 202.4 MB.
+Total: 4.618800 ms (FindLiveObjects: 0.395700 ms CreateObjectMapping: 0.154100 ms MarkObjects: 3.443800 ms  DeleteObjects: 0.500800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T15:37:34.9284942Z
+  Time since last request: 31.1482602 seconds.
+  importAddress: GUID: 40443be44f469824aac87e84bec876fe - Path: Assets/Scripts/TextureGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 40443be44f469824aac87e84bec876fe - Path: Assets/Scripts/TextureGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 40443be44f469824aac87e84bec876fe' -> (Import Result ID: '3c31cf347162f7f7ebe0f9636f808557') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f3aea03e81cfb0bce17198d480efe561 DependenciesID=db2aa3ed84fa4dc2cff2bd22f3a68c30 StaticDependenciesID=98e6c37fdeba8fab999f8338f2a3ae33 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 867 unused Assets / (43.8 KB). Loaded Objects now: 1568.
+Memory consumption went from 202.6 MB to 202.6 MB.
+Total: 8.930700 ms (FindLiveObjects: 0.381400 ms CreateObjectMapping: 0.069600 ms MarkObjects: 8.139600 ms  DeleteObjects: 0.162200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T15:38:38.0539751Z
+  Time since last request: 63.122114 seconds.
+  importAddress: GUID: 40443be44f469824aac87e84bec876fe - Path: Assets/Scripts/TextureGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 40443be44f469824aac87e84bec876fe - Path: Assets/Scripts/TextureGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 40443be44f469824aac87e84bec876fe' -> (Import Result ID: '550f48d173d1c693acb762526ce10032') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b90e35f5364b546b024aed0df4383a14 DependenciesID=cfaef522d884f0c7cd6b02ca8456b786 StaticDependenciesID=f964aae27c020a22db95deaff350f864 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 867 unused Assets / (97.8 KB). Loaded Objects now: 1568.
+Memory consumption went from 202.6 MB to 202.5 MB.
+Total: 6.975200 ms (FindLiveObjects: 0.357100 ms CreateObjectMapping: 0.060400 ms MarkObjects: 6.187800 ms  DeleteObjects: 0.198900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T15:39:03.9306763Z
+  Time since last request: 25.8696156 seconds.
+  importAddress: GUID: 40443be44f469824aac87e84bec876fe - Path: Assets/Scripts/TextureGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 40443be44f469824aac87e84bec876fe - Path: Assets/Scripts/TextureGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 40443be44f469824aac87e84bec876fe' -> (Import Result ID: 'aec39b82afb259f07431c2fc18da88aa') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d20147e1682844071bcfbccff3d22f79 DependenciesID=a26193413c8fa16ca06890250892cba8 StaticDependenciesID=a24fd5838defcd0b91674b82bda909c3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 867 unused Assets / (202.7 KB). Loaded Objects now: 1568.
+Memory consumption went from 202.6 MB to 202.4 MB.
+Total: 6.490800 ms (FindLiveObjects: 0.422000 ms CreateObjectMapping: 0.045400 ms MarkObjects: 5.643800 ms  DeleteObjects: 0.226300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T15:39:13.8127996Z
+  Time since last request: 9.8728099 seconds.
+  importAddress: GUID: 40443be44f469824aac87e84bec876fe - Path: Assets/Scripts/TextureGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 40443be44f469824aac87e84bec876fe - Path: Assets/Scripts/TextureGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 40443be44f469824aac87e84bec876fe' -> (Import Result ID: 'a495b4d3c50b5d940fa267e1247f3c38') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8675af8a3cf4f6cac4035a57208945b7 DependenciesID=e8b3678dc58df053bb55cd7f81670e84 StaticDependenciesID=ae857995efa365239bdb0123904e7b12 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 867 unused Assets / (37.1 KB). Loaded Objects now: 1568.
+Memory consumption went from 202.6 MB to 202.6 MB.
+Total: 4.255600 ms (FindLiveObjects: 0.390100 ms CreateObjectMapping: 0.027100 ms MarkObjects: 3.556400 ms  DeleteObjects: 0.142600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T15:39:30.2953453Z
+  Time since last request: 16.4675646 seconds.
+  importAddress: GUID: ec34ea59156371c4a80171d2fd456547 - Path: Assets/Scripts/Generator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ec34ea59156371c4a80171d2fd456547 - Path: Assets/Scripts/Generator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ec34ea59156371c4a80171d2fd456547' -> (Import Result ID: '3fa14bd6679673e4975e7836efe75ca6') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5521c9ca0df685d08dd9ddc0c6741d5a DependenciesID=f3805019c00cd5f14a7263c2d5d48afa StaticDependenciesID=36be74b17990e43953fe50d887f443dd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 867 unused Assets / (31.0 KB). Loaded Objects now: 1568.
+Memory consumption went from 202.6 MB to 202.6 MB.
+Total: 6.303800 ms (FindLiveObjects: 0.294500 ms CreateObjectMapping: 0.049100 ms MarkObjects: 5.628900 ms  DeleteObjects: 0.186800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T15:39:42.1439025Z
+  Time since last request: 11.8464746 seconds.
+  importAddress: GUID: ec34ea59156371c4a80171d2fd456547 - Path: Assets/Scripts/Generator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ec34ea59156371c4a80171d2fd456547 - Path: Assets/Scripts/Generator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ec34ea59156371c4a80171d2fd456547' -> (Import Result ID: '0ac5dba271b004f0493287f32d4f2661') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dc4cb07d8ae91a3a16cc257cdc052479 DependenciesID=5714646d0c24f47dfb52fef7710d5f8b StaticDependenciesID=fad682ca4b6621590f593c2368efb5cf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.486 seconds
+Domain Reload Profiling: 1126ms
+	BeginReloadAssembly (285ms)
+		DisableScriptedObjects (16ms)
+		CreateAndSetChildDomain (51ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (51ms)
+	LoadAllAssembliesAndSetupDomain (277ms)
+		LoadAssemblies (293ms)
+		TypeCache.Refresh (7ms)
+		AnalyzeDomain (21ms)
+			BuildScriptInfoCaches (19ms)
+	FinalizeReload (487ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (97ms)
+			ProcessInitializeOnLoadAttributes (199ms)
+			ProcessInitializeOnLoadMethodAttributes (37ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 867 unused Assets / (224.9 KB). Loaded Objects now: 1569.
+Memory consumption went from 205.2 MB to 205.0 MB.
+Total: 3.387300 ms (FindLiveObjects: 0.246100 ms CreateObjectMapping: 0.024400 ms MarkObjects: 2.874700 ms  DeleteObjects: 0.114800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.486 seconds
+Domain Reload Profiling: 946ms
+	BeginReloadAssembly (195ms)
+		DisableScriptedObjects (10ms)
+		CreateAndSetChildDomain (28ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (39ms)
+	LoadAllAssembliesAndSetupDomain (203ms)
+		LoadAssemblies (195ms)
+		TypeCache.Refresh (4ms)
+		AnalyzeDomain (2ms)
+	FinalizeReload (487ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (94ms)
+			ProcessInitializeOnLoadAttributes (197ms)
+			ProcessInitializeOnLoadMethodAttributes (50ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 867 unused Assets / (228.9 KB). Loaded Objects now: 1570.
+Memory consumption went from 206.9 MB to 206.7 MB.
+Total: 3.516000 ms (FindLiveObjects: 0.247300 ms CreateObjectMapping: 0.024500 ms MarkObjects: 2.985200 ms  DeleteObjects: 0.127600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Editor is closing down
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
