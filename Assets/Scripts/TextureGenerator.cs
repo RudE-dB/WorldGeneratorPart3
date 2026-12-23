@@ -6,16 +6,15 @@ public static class TextureGenerator {
 	// Height Map Colors
 	private static Color DeepColor = new Color(15/255f, 30/255f, 80/255f, 1);
 	private static Color ShallowColor = new Color(15/255f, 40/255f, 90/255f, 1);
-	private static Color RiverColor = new Color(30/255f, 120/255f, 200/255f, 1);
 	private static Color SandColor = new Color(198 / 255f, 190 / 255f, 31 / 255f, 1);
 	private static Color GrassColor = new Color(50 / 255f, 220 / 255f, 20 / 255f, 1);
 	private static Color ForestColor = new Color(16 / 255f, 160 / 255f, 0, 1);
 	private static Color RockColor = new Color(0.5f, 0.5f, 0.5f, 1);            
 	private static Color SnowColor = new Color(1, 1, 1, 1);
 
+
 	private static Color IceWater = new Color (210/255f, 255/255f, 252/255f, 1);
 	private static Color ColdWater = new Color (119/255f, 156/255f, 213/255f, 1);
-	private static Color RiverWater = new Color (65/255f, 110/255f, 179/255f, 1);
 
 	// Height Map Colors
 	private static Color Coldest = new Color(0, 1, 1, 1);
@@ -65,6 +64,9 @@ public static class TextureGenerator {
 				case HeightType.Snow:
 					pixels[x + y * width] = SnowColor;
 					break;
+
+
+
 				case HeightType.River:
 					pixels[x + y * width] = RiverColor;
 					break;
@@ -229,23 +231,70 @@ public static class TextureGenerator {
                 {
                     pixels[x + y * width] = ShallowColor;
                 }
+		}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		// Water tiles
+		if (tiles[x, y].HeightType == HeightType.DeepWater)
+		{
+			pixels[x + y * width] = DeepColor;
+		}
+		else if (tiles[x, y].HeightType == HeightType.ShallowWater)
+		{
+			pixels[x + y * width] = ShallowColor;
+		}
+
+
+
+
+
+
+
+
+
+
+		// add a outline
+		if (tiles[x, y].HeightType >= HeightType.Sand && tiles[x, y].HeightType != HeightType.River)
+
 
                 // draw rivers
                 if (tiles[x, y].HeightType == HeightType.River)
+
                 {
                     float heatValue = tiles[x, y].HeatValue;
 
                     if (tiles[x, y].HeatType == HeatType.Coldest)
                         pixels[x + y * width] = Color.Lerp(IceWater, ColdWater, (heatValue) / (coldest));
+		else if (tiles[x, y].HeatType == HeatType.Colder)
+			pixels[x + y * width] = ColdWater;
+		else if (tiles[x, y].HeatType == HeatType.Cold)
+			pixels[x + y * width] = ShallowColor;
                     else if (tiles[x, y].HeatType == HeatType.Colder)
                         pixels[x + y * width] = Color.Lerp(ColdWater, RiverWater, (heatValue - coldest) / (colder - coldest));
                     else if (tiles[x, y].HeatType == HeatType.Cold)
                         pixels[x + y * width] = Color.Lerp(RiverWater, ShallowColor, (heatValue - colder) / (cold - colder));
                     else
                         pixels[x + y * width] = ShallowColor;
+
                 }
 
 
+
+		// add a outline
+		if (tiles[x, y].HeightType >= HeightType.Sand)
                 // add a outline
                 if (tiles[x, y].HeightType >= HeightType.Shore && tiles[x, y].HeightType != HeightType.River)
                 {
@@ -262,3 +311,5 @@ public static class TextureGenerator {
     }
 
 }
+
+

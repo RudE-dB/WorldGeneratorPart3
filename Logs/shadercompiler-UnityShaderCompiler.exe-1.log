@@ -8,3 +8,8 @@ RunExternalCompiler: end
 compileSnippet complete
  ok=1 outsize=1670
 
+Cmd: initializeCompiler
+
+Cmd: initializeCompiler
+
+Cmd: shutdown

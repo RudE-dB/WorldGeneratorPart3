@@ -200,3 +200,190 @@ params: {}
 [2026-12-22T16:54:21.667Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.115] from registry 'https://packages.unity.com'
 [2026-12-22T16:54:22.471Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.115] from registry 'https://packages.unity.com' (size: 11.4 kB, time: 794ms)
 [2026-12-22T16:54:25.899Z][INFO] project:list-packages --> 200 (6036 ms)
+[2026-12-22T17:21:10.260Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-22T17:21:10.336Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-22T17:21:10.356Z][INFO] config:project:get-registries --> 200 (20 ms)
+[2026-12-22T17:21:10.419Z][INFO] project:list-packages --> 200 (170 ms)
+[2026-12-22T19:26:59.295Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-22T19:26:59.757Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-22T19:26:59.848Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-22T19:26:59.849Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-22T19:27:00.030Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-22T19:27:00.032Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-22T19:27:00.044Z][INFO] project:list-packages --> 200 (765 ms)
+[2026-12-22T21:09:43.488Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-22T21:09:44.836Z][INFO] project:list-packages --> 200 (1348 ms)
+[2026-12-22T21:11:44.902Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-22T21:11:44.917Z][INFO] packages:get-all-packageinfo <-- Request received
+params: {}
+[2026-12-22T21:11:44.932Z][INFO] packages:get-all-packageinfo <-- Request received
+params: {}
+[2026-12-22T21:11:44.942Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-22T21:11:45.950Z][INFO] packages:get-all-packageinfo --> 200 (1018 ms)
+[2026-12-22T21:11:46.100Z][INFO] project:list-packages --> 200 (1198 ms)
+[2026-12-22T21:11:46.102Z][INFO] project:list-packages --> 200 (1159 ms)
+[2026-12-22T21:11:46.762Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.addressables@2.11.2"
+}
+[2026-12-22T21:11:46.777Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy@2.14.0"
+}
+[2026-12-22T21:11:46.792Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.project-auditor-rules@1.0.3"
+}
+[2026-12-22T21:11:46.805Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.scriptablebuildpipeline@3.0.3"
+}
+[2026-12-22T21:11:46.819Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.moderation@1.0.2"
+}
+[2026-12-22T21:11:46.848Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.multiplayer@2.4.1"
+}
+[2026-12-22T21:11:46.862Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.push-notifications@4.0.2"
+}
+[2026-12-22T21:11:46.877Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.steamworks-api@1.0.0"
+}
+[2026-12-22T21:11:46.890Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.androidxr-openxr@1.4.2"
+}
+[2026-12-22T21:11:46.906Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.arcore@6.6.2"
+}
+[2026-12-22T21:11:46.915Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.arfoundation@6.6.2"
+}
+[2026-12-22T21:11:46.931Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.arkit@6.6.2"
+}
+[2026-12-22T21:11:46.940Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.hands@1.9.0"
+}
+[2026-12-22T21:11:46.950Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.interaction.toolkit@3.6.1"
+}
+[2026-12-22T21:11:46.964Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.openxr@1.18.1"
+}
+[2026-12-22T21:11:47.156Z][INFO] packages:get-packageinfo --> 200 (294 ms)
+[2026-12-22T21:11:47.157Z][INFO] packages:get-packageinfo --> 200 (338 ms)
+[2026-12-22T21:11:47.301Z][INFO] packages:get-packageinfo --> 200 (424 ms)
+[2026-12-22T21:11:47.450Z][INFO] packages:get-packageinfo --> 200 (602 ms)
+[2026-12-22T21:11:47.785Z][INFO] packages:get-packageinfo --> 200 (1008 ms)
+[2026-12-22T21:11:47.886Z][INFO] packages:get-packageinfo --> 200 (1124 ms)
+[2026-12-22T21:11:47.972Z][INFO] packages:get-packageinfo --> 200 (1180 ms)
+[2026-12-22T21:11:48.111Z][INFO] packages:get-packageinfo --> 200 (1306 ms)
+[2026-12-22T21:11:48.289Z][INFO] packages:get-packageinfo --> 200 (1383 ms)
+[2026-12-22T21:11:48.311Z][INFO] packages:get-packageinfo --> 200 (1421 ms)
+[2026-12-22T21:11:48.347Z][INFO] packages:get-packageinfo --> 200 (1397 ms)
+[2026-12-22T21:11:48.409Z][INFO] packages:get-packageinfo --> 200 (1478 ms)
+[2026-12-22T21:11:48.488Z][INFO] packages:get-packageinfo --> 200 (1548 ms)
+[2026-12-22T21:11:48.530Z][INFO] packages:get-packageinfo --> 200 (1615 ms)
+[2026-12-22T21:11:48.559Z][INFO] packages:get-packageinfo --> 200 (1595 ms)
+[2026-12-22T21:11:48.589Z][INFO] packages:get-all-packageinfo --> 200 (3673 ms)
+[2026-12-22T21:11:48.943Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.vivox@16.13.0"
+}
+[2026-12-22T21:11:48.953Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.compositionlayers@2.6.1"
+}
+[2026-12-22T21:11:48.968Z][INFO] packages:get-packageinfo --> 200 (25 ms)
+[2026-12-22T21:11:48.972Z][INFO] packages:get-packageinfo --> 200 (19 ms)
+[2026-12-22T21:16:09.353Z][INFO] project:add-remove-dependencies <-- Request received
+params: {}
+[2026-12-22T21:16:09.843Z][INFO] project:add-remove-dependencies --> 207 (490 ms)
+[2026-12-22T21:16:29.377Z][INFO] project:add-remove-dependencies <-- Request received
+params: {}
+[2026-12-22T21:16:29.418Z][INFO] project:add-remove-dependencies --> 207 (40 ms)
+[2026-12-22T21:19:22.609Z][INFO] project:add-remove-dependencies <-- Request received
+params: {}
+[2026-12-22T21:19:22.628Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-22T21:19:23.378Z][INFO] project:list-packages --> 200 (751 ms)
+[2026-12-22T21:19:24.964Z][INFO] Cloning git package:
+  Repository: 'https://github.com/CoplayDev/unity-mcp.git'
+  Package location in repository: 'MCPForUnity'
+  Commit-ish: 'main'
+  Destination: 'C:\Users\rudyb\gallant\WorldGeneratorPart3\Library\PackageCache'
+[2026-12-22T21:19:33.953Z][INFO] project:add-remove-dependencies --> 200 (11345 ms)
+[2026-12-22T21:19:34.030Z][INFO] project:add-remove-dependencies <-- Request received
+params: {}
+[2026-12-22T21:19:34.759Z][INFO] Cloning git package:
+  Repository: 'https://github.com/CoplayDev/unity-mcp.git'
+  Package location in repository: 'MCPForUnity'
+  Commit-ish: 'main'
+  Destination: 'C:\Users\rudyb\gallant\WorldGeneratorPart3\Library\PackageCache'
+[2026-12-22T21:19:41.973Z][INFO] project:add-remove-dependencies --> 200 (7943 ms)
+[2026-12-22T21:19:42.088Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-12-22T21:19:42.151Z][WARN] Requested version [3.0.2] for package [com.unity.nuget.newtonsoft-json] overridden by minimum version [3.2.2].
+[2026-12-22T21:19:42.152Z][INFO] project:resolve-packages --> 200 (64 ms)
+[2026-12-22T21:19:42.309Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-22T21:19:42.311Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-22T21:19:42.323Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-22T21:19:42.401Z][INFO] project:list-packages --> 200 (78 ms)
+[2026-12-22T21:19:50.987Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-22T21:19:51.063Z][INFO] project:list-packages --> 200 (76 ms)
+[2026-12-22T23:27:50.533Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-22T23:27:50.875Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-22T23:27:51.169Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-22T23:27:51.175Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-22T23:27:51.233Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-22T23:27:51.243Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-22T23:27:51.427Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-22T23:27:51.462Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-22T23:27:51.469Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-22T23:27:51.472Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-12-22T23:27:51.482Z][INFO] project:list-packages --> 200 (949 ms)
+[2026-12-23T08:17:55.570Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-23T08:17:58.741Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.116] from registry 'https://packages.unity.com'
+[2026-12-23T08:17:59.630Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.116] from registry 'https://packages.unity.com' (size: 11.4 kB, time: 888ms)
+[2026-12-23T08:18:02.113Z][INFO] project:list-packages --> 200 (6543 ms)
+[2026-12-23T08:26:01.325Z][INFO] project:embed-package <-- Request received
+params: {
+  "packageName": "com.coplaydev.unity-mcp"
+}
+[2026-12-23T08:26:03.616Z][INFO] project:embed-package --> 200 (2291 ms)
+[2026-12-23T08:26:03.661Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-12-23T08:26:04.529Z][WARN] Requested version [3.0.2] for package [com.unity.nuget.newtonsoft-json] overridden by minimum version [3.2.2].
+[2026-12-23T08:26:04.529Z][INFO] project:resolve-packages --> 200 (868 ms)
+[2026-12-23T08:26:04.751Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-23T08:26:04.758Z][INFO] config:project:get-registries --> 200 (7 ms)
+[2026-12-23T08:26:04.766Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-23T08:26:04.897Z][INFO] project:list-packages --> 200 (131 ms)
+[2026-12-23T08:26:36.421Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-23T08:26:36.554Z][INFO] project:list-packages --> 200 (134 ms)
